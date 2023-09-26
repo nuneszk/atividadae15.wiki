@@ -16,3 +16,15 @@
     println("Bem Vindo " + nome)
     }
 
+### Chamando variavel e mostrado resultado
+
+        //chamar bemV() com parametro
+    bemV("Edney")
+        //Resultado
+    Bem vindo Edney 
+
+### passando parametro e obtendo retorno, fazendo a soma de dois numeros inteiros.
+
+    fun incrementos(x: Int): Int {
+    return (x + 1)
+    }
