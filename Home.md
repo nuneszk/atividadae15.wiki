@@ -9,3 +9,10 @@
 ### Resultado 
 
      Ola mundo
+
+## função passando parametros, fazer a junção da função com um texto.
+
+    fun bemV(nome: String) {
+    println("Bem Vindo " + nome)
+    }
+
