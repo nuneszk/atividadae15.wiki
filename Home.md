@@ -40,6 +40,21 @@
 
 ## Passando parametro e obtendo retorno com divisão 
 
+       //divide() dois numeros reais
     fun divide(nu1:Double,nu2:Double):Double{
     return(nu1/nu2)
     }
+
+## Chamando variavel 
+        //Resultado da divisão
+    var div=divide(20.0,2.0)
+    Println(div)
+
+### Resultado
+
+        10.0
+
+
+# Resultado Geral
+
+https://replit.com/@q-KaiqueKaique/ativ-15#main.kt
