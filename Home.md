@@ -1,4 +1,4 @@
-### Functions
+# Functions
 
 ## Função sem parametros
 
