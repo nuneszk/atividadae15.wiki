@@ -54,7 +54,6 @@
 
         10.0
 
-
 # Resultado Geral
 
 https://replit.com/@q-KaiqueKaique/ativ-15#main.kt
