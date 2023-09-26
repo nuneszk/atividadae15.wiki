@@ -28,3 +28,9 @@
     fun incrementos(x: Int): Int {
     return (x + 1)
     }
+
+## chamar a variavel 
+
+    var result = soma2(20, 30) 
+    println(result)
+
