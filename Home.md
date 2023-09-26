@@ -10,7 +10,7 @@
 
      Ola mundo
 
-## função passando parametros, fazer a junção da função com um texto.
+## Função passando parametros, fazer a junção da função com um texto.
 
     fun bemV(nome: String) {
     println("Bem Vindo " + nome)
@@ -23,13 +23,13 @@
         //Resultado
     Bem vindo Edney 
 
-## passando parametro e obtendo retorno, fazendo a soma de dois numeros inteiros.
+## Passando parametro e obtendo retorno, fazendo a soma de dois numeros inteiros.
 
     fun incrementos(x: Int): Int {
     return (x + 1)
     }
 
-## chamar a variavel 
+## Chamar a variavel 
 
     var result = soma2(20, 30) 
     println(result)
@@ -38,3 +38,8 @@
 
     50
 
+## Passando parametro e obtendo retorno com divisão 
+
+    fun divide(nu1:Double,nu2:Double):Double{
+    return(nu1/nu2)
+    }
